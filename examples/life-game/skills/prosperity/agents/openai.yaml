@@ -1,0 +1,13 @@
+interface:
+  display_name: 人生遊戲 02｜富裕法則
+  short_description: 人生遊戲贏家法則第02章，用現有資源預先做一份能用的準備，提出今日行動。
+  default_prompt: 請用 $prosperity 協助我處理「我想接企業內訓，等有人邀課再準備。」並提出一個今天能做的行動。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

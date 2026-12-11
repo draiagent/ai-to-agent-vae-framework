@@ -1,0 +1,13 @@
+interface:
+  display_name: 人生遊戲 09｜完美的自我表現
+  short_description: 人生遊戲贏家法則第09章，用有事實根據的自我肯定啟動第一步，提出今日行動。
+  default_prompt: 請用 $self-expression 協助我處理「平常我會算這類題目，一考算術就緊張。」並提出一個今天能做的行動。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

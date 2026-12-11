@@ -1,0 +1,13 @@
+interface:
+  display_name: 人生遊戲 03｜語言的力量
+  short_description: 人生遊戲贏家法則第03章，把絕對化預言改成事實與下一步，提出今日行動。
+  default_prompt: 請用 $power-of-words 協助我處理「今天又沒趕上車，我總是錯過班車。」並提出一個今天能做的行動。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

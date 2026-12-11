@@ -1,0 +1,13 @@
+interface:
+  display_name: 人生遊戲 01｜人生是一場遊戲
+  short_description: 人生遊戲贏家法則第01章，從舊經驗找出這次能查證的差異，提出今日行動。
+  default_prompt: 請用 $life-game 協助我處理「想再開課，一想到上次那排空椅子就退縮。」並提出一個今天能做的行動。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

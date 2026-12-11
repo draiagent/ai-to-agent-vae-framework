@@ -1,0 +1,13 @@
+interface:
+  display_name: 人生遊戲 06｜拋下重擔
+  short_description: 人生遊戲贏家法則第06章，保留跟進責任並讓自己暫停擔心，提出今日行動。
+  default_prompt: 請用 $release-burden 協助我處理「約好明早確認搬琴時間，我還是怕來不及。」並提出一個今天能做的行動。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

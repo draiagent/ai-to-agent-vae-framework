@@ -1,0 +1,13 @@
+interface:
+  display_name: 人生遊戲 05｜因果報應法則與寬恕法則
+  short_description: 人生遊戲贏家法則第05章，把強求改成可以拒絕的請求，提出今日行動。
+  default_prompt: 請用 $karma-forgiveness 協助我處理「我怕女兒旅行不安全，硬要她取消行程。」並提出一個今天能做的行動。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

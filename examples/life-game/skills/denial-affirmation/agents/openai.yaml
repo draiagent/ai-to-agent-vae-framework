@@ -1,0 +1,13 @@
+interface:
+  display_name: 人生遊戲 10｜拒絕與認可
+  short_description: 人生遊戲贏家法則第10章，保留真實限制，找出仍能採取的行動，提出今日行動。
+  default_prompt: 請用 $denial-affirmation 協助我處理「我連生活費都沒有，怎麼可能找到工作？」並提出一個今天能做的行動。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

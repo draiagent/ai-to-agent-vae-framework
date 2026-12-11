@@ -1,0 +1,13 @@
+interface:
+  display_name: 人生遊戲 04｜不抵抗法則
+  short_description: 人生遊戲贏家法則第04章，在不漏接消息的前提下恢復一項工作，提出今日行動。
+  default_prompt: 請用 $non-resistance 協助我處理「我怕錯過來電，桌上的文件都沒看。」並提出一個今天能做的行動。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

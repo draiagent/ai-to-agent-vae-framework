@@ -1,0 +1,13 @@
+interface:
+  display_name: 人生遊戲贏家法則Agent
+  short_description: 從一句困擾判斷適用章節，整合十章技能，提出今天能做的一件事。
+  default_prompt: 請用 $life-game-agent 理解我的困擾，選擇適合的章節，給我一句啟示與一個今日行動。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

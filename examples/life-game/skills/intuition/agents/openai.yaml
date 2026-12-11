@@ -1,0 +1,13 @@
+interface:
+  display_name: 人生遊戲 08｜遵循直覺的指導
+  short_description: 人生遊戲贏家法則第08章，將直覺轉為可撤回的小實驗，提出今日行動。
+  default_prompt: 請用 $intuition 協助我處理「明明沒什麼要買，怎麼突然想去麵包店？」並提出一個今天能做的行動。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
