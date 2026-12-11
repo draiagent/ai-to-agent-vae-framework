@@ -62,6 +62,6 @@ v0.1.0 · 2026-12-12 · 首版草稿。文件可直接閱讀，技能需要支�
 
 ## 作者
 
-AI Coach 益力康陳董 x CGM Coach 血糖教練 | 2026 AI to Agent
+AI Coach 益力康陳董 x CGM Coach 血糖教練 | 2026 AI to Agent | 2027 AI to AGI Agent
 
-系列圖卡另保留「2027 AI to AGI Agent」完整署名。素材來源與排除範圍見 [LICENSE](LICENSE)。
+素材來源與排除範圍見 [LICENSE](LICENSE)。
