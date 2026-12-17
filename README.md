@@ -1,10 +1,8 @@
 # AI to Agent｜VAE 視覺代理工程框架
 
-VAE 教學方法論：
+把知識轉成 Agent 能執行的規格。先寫下什麼情況要追問，再寫出能交付的行動，最後用反例檢查判斷邊界。
 
-AI 負責語意理解與智能決策，程式負責確定性的格式組合與規則驗收，人類負責最終品質判斷。
-
-把書籍、課程與工作經驗轉化為可選用、可執行、可驗收的技能。使用者從一句困擾開始，Agent 協助找出今天能做的一件事。
+[學方法](https://github.com/draiagent/ai-to-agent-vae) → [設計流程](https://github.com/draiagent/ai-to-agent-vae-framework) → [看實作](https://github.com/draiagent/ai-to-agent-life-game) → [核對五天實測](https://github.com/draiagent/ai-to-agent-life-game/blob/8e90e4db1dd577d7a8bc778086fa8d28636d4790/docs/H-MVP-實測紀錄.md)
 
 **[先讀網誌｜學了這麼多，遇到問題還是不知道怎麼用？讓 Agent 幫你找到下一步](docs/blog.md)**
 
@@ -60,7 +58,20 @@ AI 負責語意理解與智能決策，程式負責確定性的格式組合與�
 
 ## 版本與後續
 
-v0.1.0 · 2026-12-12 · 首版草稿。文件可直接閱讀，技能需要支援讀取指令與參考檔的環境。尚未提供網站或常駐服務。後續將以 30 組案例進行實機與獨立驗收，再評估網站部署。
+本框架保留 v0.1.0 教材與[初版驗證紀錄](tests/report.md)。[人生遊戲 AI 教練](https://github.com/draiagent/ai-to-agent-life-game)已於 2026-12-17 部署，限指定帳號。模擬路由與[五天真模型實測](https://github.com/draiagent/ai-to-agent-life-game/blob/8e90e4db1dd577d7a8bc778086fa8d28636d4790/docs/H-MVP-實測紀錄.md)分開驗收。
+
+### 如何把實測結果寫回規格
+
+| 關卡 | 通過條件 | 反例 |
+|---|---|---|
+| VAD 判斷 | 原話能支持選章，缺關鍵條件先追問 | 只看到「等」就判定工作停擺 |
+| VAC 執行 | 追問前核對原文，保留已知限制 | 已有週五下午的約定，卻要使用者重訂時間 |
+| VSC 技能 | 今日行動能落實章節定義 | 第 1 章要求查證差異，卻讓人猜活動結果 |
+| 驗收 | 每輪由程式與 VAC 06 自檢，發布前及上線抽查另做獨立驗收 | 只看選章正確率，漏掉行動不可行 |
+
+五天內選章正確 15/15，完全符合技能規格 13/15。每次修正請留下「原話 → 判斷依據 → 失敗原因 → 修正規則 → 同題重測 → 新句反例」。
+
+應用版第 1、11、12、13、16、17、18、20 題依 B 定稿重新判定。比對時以[應用版路由測試](https://github.com/draiagent/ai-to-agent-life-game/blob/8e90e4db1dd577d7a8bc778086fa8d28636d4790/tests/g3.test.js)為準，保留舊欄位供追溯。
 
 [版本紀錄](CHANGELOG.md) · [貢獻說明](CONTRIBUTING.md) · [授權](LICENSE)（保留所有權利） · [發布說明](docs/release.md)
 
