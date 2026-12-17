@@ -2,7 +2,7 @@
 
 把知識轉成 Agent 能執行的規格。先寫下什麼情況要追問，再寫出能交付的行動，最後用反例檢查判斷邊界。
 
-[學方法](https://github.com/draiagent/ai-to-agent-vae) → [設計流程](https://github.com/draiagent/ai-to-agent-vae-framework) → [看實作](https://github.com/draiagent/ai-to-agent-life-game) → [核對五天實測](https://github.com/draiagent/ai-to-agent-life-game/blob/8e90e4db1dd577d7a8bc778086fa8d28636d4790/docs/H-MVP-實測紀錄.md)
+[⓪ 從這裡開始](https://github.com/draiagent/ai-to-agent-100) → [學方法](https://github.com/draiagent/ai-to-agent-vae) → [設計流程](https://github.com/draiagent/ai-to-agent-vae-framework) → [看實作](https://github.com/draiagent/ai-to-agent-life-game) → [核對五天實測](https://github.com/draiagent/ai-to-agent-life-game/blob/8e90e4db1dd577d7a8bc778086fa8d28636d4790/docs/H-MVP-實測紀錄.md)
 
 **[先讀網誌｜學了這麼多，遇到問題還是不知道怎麼用？讓 Agent 幫你找到下一步](docs/blog.md)**
 
