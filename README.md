@@ -56,6 +56,17 @@
 - [examples](examples/) 收錄兩種應用。書籍案例另含 14 張圖卡、4 份 SVG 與 11 個技能。
 - [tests](tests/) 提供案例、檢查指令與結果。
 
+## VAE 系列專案
+
+| Repository | 核心定位 | 解決問題 |
+|---|---|---|
+| [ai-to-agent-vae](https://github.com/draiagent/ai-to-agent-vae) | VAE 核心方法論 | 如何設計 Agent 工程？ |
+| [ai-to-agent-vae-framework](https://github.com/draiagent/ai-to-agent-vae-framework) | VAE 通用工程框架 | 如何建立完整工程架構？ |
+| [ai-to-agent-vae-hybrid](https://github.com/draiagent/ai-to-agent-vae-hybrid) | VAE 混合式協作工程 | 如何實現雲地互補與資源配置？ |
+| [ai-to-agent-osd](https://github.com/draiagent/ai-to-agent-osd) | 多 Agent 協作決策模型 | 如何選擇協作模式？ |
+| [ai-to-agent-re-agent](https://github.com/draiagent/ai-to-agent-re-agent) | 工作流程拆解與重組 | 如何優化現有工作流程？ |
+| [ai-to-agent-output-review](https://github.com/draiagent/ai-to-agent-output-review) | 獨立驗收與品質管理 | 如何確保交付成果符合需求？ |
+
 ## 版本與後續
 
 本框架保留 v0.1.0 教材與[初版驗證紀錄](tests/report.md)。[人生遊戲 AI 教練](https://github.com/draiagent/ai-to-agent-life-game)已於 2026-12-17 部署，限指定帳號。模擬路由與[五天真模型實測](https://github.com/draiagent/ai-to-agent-life-game/blob/8e90e4db1dd577d7a8bc778086fa8d28636d4790/docs/H-MVP-實測紀錄.md)分開驗收。
